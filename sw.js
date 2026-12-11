@@ -1,6 +1,6 @@
 // Offline-first service worker: alles wordt bij de eerste keer gecachet,
 // daarna start de app direct en ververst op de achtergrond (stale-while-revalidate).
-const CACHE = 'tafels-int-v48';   // alleen eigen caches (tafels-int-...) worden opgeruimd: de Nederlandse app op hetzelfde domein heeft een eigen cache
+const CACHE = 'tafels-int-v49';   // alleen eigen caches (tafels-int-...) worden opgeruimd: de Nederlandse app op hetzelfde domein heeft een eigen cache
 const ASSETS = [
   './',
   './index.html',

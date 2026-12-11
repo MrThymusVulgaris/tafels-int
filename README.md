@@ -1,5 +1,7 @@
 # Tafels Oefenen
 
+> **Archief.** Deze meertalige versie is op 11 december 2026 samengevoegd met [MrThymusVulgaris/tafels](https://github.com/MrThymusVulgaris/tafels) (v50). Daar gaat het verder. *This multilingual version was merged into MrThymusVulgaris/tafels (v50); development continues there.*
+
 🇳🇱 [Nederlands](#nederlands) · 🇬🇧 [English](#english) · 📜 [Changelog](CHANGELOG.md)
 
 ---

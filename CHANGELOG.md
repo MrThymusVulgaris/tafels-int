@@ -4,6 +4,7 @@ Changes to Tafels Oefenen, newest first. The version (`v1.N`) is shown in the ap
 
 ## 2026-12-11
 
+- **v48** – A short privacy note under "About the app" in the settings, and a privacy policy page in all three languages for the store listing.
 - **v47** – The app now speaks Dutch, English and German. It follows the language of the device and can be switched in the settings; progress, profiles and cards stay the same in every language.
 - **v46** – The separate on/off switches for sound are gone: the volume sliders now do it all, and a slider all the way down means off. Sound that was switched off before stays off after the update.
 

@@ -2365,6 +2365,8 @@
         .st-label { font-weight: 800; font-size: 0.92rem; color: #fff; display: flex; flex-direction: column; line-height: 1.15; }
         .st-label small { font-size: 0.68rem; font-weight: 600; color: #a5a3e6; margin-top: 2px; }
         .st-sub { font-size: 0.74rem; font-weight: 700; color: #a5a3e6; }
+        .st-privacy { flex-direction: column; align-items: flex-start; gap: 4px; }
+        .st-privacy .st-sub { line-height: 1.4; }
         .st-sw { flex-shrink: 0; width: 52px; height: 30px; border-radius: 999px; position: relative; background: rgba(0, 0, 0, 0.4); border: 2px solid #4c47a8; transition: background 0.15s; }
         .st-sw i { position: absolute; top: 2px; left: 2px; width: 22px; height: 22px; border-radius: 50%; background: #a5a3e6; transition: transform 0.15s, background 0.15s; }
         .st-sw.on { background: #16a34a; border-color: #86efac; }
@@ -4028,6 +4030,8 @@ body.no-motion .xp-hud.level-up::after { display: none; }
         "h.nee": "Nee",
         "h.i_over_de_app": "ℹ️ Over de app",
         "h.versie_van_de_app": "Versie van de app",
+        "h.privacy": "🔒 Privacy",
+        "h.deze_app_verzamelt_geen_gegevens_nam": "Deze app verzamelt geen gegevens. Namen, voortgang en instellingen blijven alleen op dit toestel. Er zijn geen advertenties, geen accounts en niets wordt naar internet gestuurd.",
         "h.mijn_profiel": "👤 Mijn profiel",
         "h.statistieken": "📊 Statistieken",
         "h.naar_de_puntenwinkel": "Naar de puntenwinkel",
@@ -4467,6 +4471,8 @@ body.no-motion .xp-hud.level-up::after { display: none; }
         "h.boosterpakje": "Booster pack",
         "h.tik_op_het_pakje_om_het_te_openen": "Tap the pack to open it",
         "h.nog_een_pakje": "Another pack",
+        "h.deze_app_verzamelt_geen_gegevens_nam": "This app collects no data. Names, progress and settings stay on this device only. There are no ads, no accounts and nothing is sent to the internet.",
+        "h.privacy": "🔒 Privacy",
         "h.klaar": "Done",
         "diff.known.name": "Old friends",
         "diff.known.text": "you already know by heart",
@@ -5115,6 +5121,8 @@ body.no-motion .xp-hud.level-up::after { display: none; }
         "h.boosterpakje": "Boosterpäckchen",
         "h.tik_op_het_pakje_om_het_te_openen": "Tippe auf das Päckchen, um es zu öffnen",
         "h.nog_een_pakje": "Noch ein Päckchen",
+        "h.deze_app_verzamelt_geen_gegevens_nam": "Diese App sammelt keine Daten. Namen, Fortschritt und Einstellungen bleiben nur auf diesem Gerät. Es gibt keine Werbung, keine Konten und nichts wird ins Internet geschickt.",
+        "h.privacy": "🔒 Datenschutz",
         "h.klaar": "Fertig",
         "diff.known.name": "Alte Bekannte",
         "diff.known.text": "die du schon im Schlaf kannst",
@@ -5896,6 +5904,10 @@ body.no-motion .xp-hud.level-up::after { display: none; }
                         <div class="st-row">
                             <span class="st-label">Versie van de app</span>
                             <span id="st-ver" class="st-val-txt"></span>
+                        </div>
+                        <div class="st-row st-privacy">
+                            <span class="st-label">🔒 Privacy</span>
+                            <span class="st-sub">Deze app verzamelt geen gegevens. Namen, voortgang en instellingen blijven alleen op dit toestel. Er zijn geen advertenties, geen accounts en niets wordt naar internet gestuurd.</span>
                         </div>
                     </div>
                 </div>
@@ -16026,7 +16038,7 @@ body.no-motion .xp-hud.level-up::after { display: none; }
                 document.getElementById(valId).textContent = `${r.value}%`;
             }
             // Versienummer: hoort gelijk te lopen met CACHE in sw.js ('tafels-int-v' + dit nummer)
-            const APP_VERSION = '47';
+            const APP_VERSION = '48';
             const APP_VERSION_LABEL = `v1.${APP_VERSION}`;
             document.getElementById('pf-ver').textContent = APP_VERSION_LABEL;
             document.getElementById('st-ver').textContent = APP_VERSION_LABEL;
